@@ -7,6 +7,8 @@
 @param int totalPages
 @param int totalCount
 @param java.util.Map<Long, Long> siteCounts
+@param String flashSuccess
+@param String flashError
 
 <!DOCTYPE html>
 <html lang="ru">
@@ -37,6 +39,13 @@
             <a class="button" href="/admin">Админка</a>
         </div>
     </div>
+
+    @if(flashSuccess != null)
+        <div class="alert alert--success">${flashSuccess}</div>
+    @endif
+    @if(flashError != null)
+        <div class="alert alert--error">${flashError}</div>
+    @endif
 
     <section class="card">
         <div class="card__header">
